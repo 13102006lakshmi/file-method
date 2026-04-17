@@ -1,0 +1,16 @@
+# Combined file handling program
+
+# Step 1: Write to file (overwrite if exists)
+with open("example.txt", "w") as file:
+    file.write("Hello Lakshmi!\n")
+    file.write("This is the first line.\n")
+
+# Step 2: Append more data
+with open("example.txt", "a") as file:
+    file.write("This line is appended later.\n")
+
+# Step 3: Read and display content
+with open("example.txt", "r") as file:
+    content = file.read()
+    print("File Content:\n")
+    print(content)
